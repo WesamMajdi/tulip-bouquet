@@ -6,7 +6,7 @@ An animated tulip bouquet on a night background, made with plain HTML, CSS and J
 - Stems and leaves grow, then the tulips bloom one by one
 - Baby's breath, front paper wrap and a red ribbon bow appear
 - Petals fall and sparkles twinkle
-- The message «اسف كثيير زينبو ♥» fades in at the top
+- The message «اسف كثيير زينبو ♥» fades in at the top, and «I Love You Zainab ♥» under the bouquet
 
 Click anywhere to replay the animation.
 

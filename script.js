@@ -3,6 +3,7 @@ const canvas = document.getElementById("scene");
 const ctx = canvas.getContext("2d");
 
 const elMsg = document.getElementById("msg");
+const elLove = document.getElementById("love");
 
 let W, H, S, TX, TY, dpr;
 let stars = [];
@@ -546,6 +547,7 @@ function drawSparkles(t, p) {
 
 function updateHud(t) {
   elMsg.classList.toggle("show", t > 7.2);
+  elLove.classList.toggle("show", t > 8.4);
 }
 
 // ---------- main loop ----------
