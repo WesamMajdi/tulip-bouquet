@@ -2,11 +2,7 @@
 const canvas = document.getElementById("scene");
 const ctx = canvas.getContext("2d");
 
-const elTulips = document.getElementById("cTulips");
-const elBloom = document.getElementById("cBloom");
-const elPetals = document.getElementById("cPetals");
 const elMsg = document.getElementById("msg");
-const elHint = document.getElementById("hint");
 
 let W, H, S, TX, TY, dpr;
 let stars = [];
@@ -66,7 +62,6 @@ const LEAVES = [
 let breath = [];
 let sparkles = [];
 let petals = [];
-let petalCount = 0;
 let lastSpawn = 0;
 let start = performance.now();
 let lastFrame = start;
@@ -502,7 +497,7 @@ function updatePetals(t, dt) {
       c: Math.random() < 0.6 ? "#ff7f98" : "#ffb3c3",
       life: 0,
     });
-    petalCount++;
+    
   }
   for (const p of petals) {
     p.life += dt;
@@ -550,17 +545,7 @@ function drawSparkles(t, p) {
 }
 
 function updateHud(t) {
-  let bloomed = 0, sum = 0;
-  for (const c of tulips) {
-    const b = prog(t, c.bloomStart, c.bloomStart + 0.9);
-    sum += b;
-    if (b > 0.5) bloomed++;
-  }
-  elTulips.textContent = bloomed;
-  elBloom.textContent = Math.round((sum / tulips.length) * 100) + "%";
-  elPetals.textContent = petalCount;
   elMsg.classList.toggle("show", t > 7.2);
-  elHint.classList.toggle("show", t > 9);
 }
 
 // ---------- main loop ----------
@@ -599,7 +584,6 @@ function restart() {
   start = performance.now();
   lastSpawn = 0;
   petals = [];
-  petalCount = 0;
   buildBreath();
   buildSparkles();
 }

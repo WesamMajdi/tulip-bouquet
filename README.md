@@ -1,4 +1,4 @@
-# شوية ورد 💐
+# اسف كثيير زينبو 💐
 
 An animated tulip bouquet on a night background, made with plain HTML, CSS and JavaScript (Canvas 2D). Text uses the Cairo font.
 
@@ -6,7 +6,7 @@ An animated tulip bouquet on a night background, made with plain HTML, CSS and J
 - Stems and leaves grow, then the tulips bloom one by one
 - Baby's breath, front paper wrap and a red ribbon bow appear
 - Petals fall and sparkles twinkle
-- Live counters at the bottom: tulips, bloom %, petals
+- The message «اسف كثيير زينبو ♥» fades in at the top
 
 Click anywhere to replay the animation.
 
